@@ -20,7 +20,8 @@
   nav ul {
     list-style: none;
     display: flex;
-    gap: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
     margin: 0;
     padding: 0;
   }
@@ -105,7 +106,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
   gap: 2rem;
-  padding: 2rem 0 4rem;
+  padding-block: 2rem 4rem;
 }
 
 .service-card {
@@ -117,13 +118,22 @@
   h3 {
     margin-top: 0;
   }
+
+  img {
+    margin-bottom: 1rem;
+  }
 }
 
 .service-card__icon {
   width: calc(100% + 3rem);
+  max-width: none; // override img { max-width: 100% } so it reaches both card edges
   margin: -1.5rem -1.5rem 1rem;
   aspect-ratio: 16 / 10;
   object-fit: cover;
+}
+
+.post img {
+  margin-top: 1rem;
 }
 
 .post-list {
@@ -142,7 +152,7 @@
 }
 
 .contact-details {
-  padding: 2rem 0 4rem;
+  padding-block: 2rem 4rem;
 
   dt {
     font-weight: 700;
