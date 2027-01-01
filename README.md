@@ -11,7 +11,7 @@ whole pipeline working end to end: content → build → GitHub Actions → GitH
 
 - `src/_data/business.json`, `services.json`, `team.json` filled in with fictional
   content instead of placeholders
-- Two sample blog posts, one with a cover image
+- Two sample blog posts, each with a cover image
 - `AGENTS.md`/`METHODOLOGY.md`/`INTAKE-WORKSHEET.md` (agency-internal docs) trimmed —
   a real client repo doesn't need those, only `AGENTS.md` for future edits
 - `pathPrefix` set to `/client-site-example/` and the sitemap/feed hostnames point at
