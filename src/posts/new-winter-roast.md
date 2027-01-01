@@ -5,5 +5,4 @@ date: 2026-01-22
 tags: news
 image: /img/blog/new-winter-roast.jpg
 ---
-This one's bright — stone fruit and a little floral note that shows up best as a
-pour-over. Ask at the counter if you want a taste before committing to a full cup.
+This one's bright — stone fruit and a little floral note that shows up best as a pour-over. Ask at the counter if you want a taste before committing to a full cup.
